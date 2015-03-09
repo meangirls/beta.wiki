@@ -1,1 +1,1 @@
-# Test Wiki
+# Mean Girls Wiki
